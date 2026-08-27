@@ -1,0 +1,1652 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>For Brindha ❤️</title>
+
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+
+      
+            min-height: 100vh;
+
+            font-family:
+                "Segoe UI",
+                Arial,
+                sans-serif;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #ff758c,
+                    #ff7eb3
+                );
+
+            color: white;
+
+            overflow-x: hidden;
+        }
+
+
+        /* =========================================
+           FLOATING HEARTS
+        ========================================= */
+
+        .floating-heart {
+
+            position: fixed;
+
+            bottom: -50px;
+
+            font-size: 25px;
+
+            pointer-events: none;
+
+            z-index: 1;
+
+            animation:
+                floatUp 8s linear infinite;
+
+            opacity: 0;
+        }
+
+
+        @keyframes floatUp {
+
+            0% {
+                transform:
+                    translateY(0)
+                    rotate(0deg);
+
+                opacity: 0;
+            }
+
+            15% {
+                opacity: 0.8;
+            }
+
+            100% {
+                transform:
+                    translateY(-110vh)
+                    rotate(360deg);
+
+                opacity: 0;
+            }
+        }
+
+
+        /* =========================================
+           MAIN CARD
+        ========================================= */
+
+        .container {
+
+            width: 92%;
+
+            max-width: 850px;
+
+            margin: 50px auto;
+
+            padding: 55px 30px;
+
+            text-align: center;
+
+            background:
+                rgba(255,255,255,0.16);
+
+            backdrop-filter:
+                blur(15px);
+
+            border:
+                1px solid
+                rgba(255,255,255,0.25);
+
+            border-radius: 30px;
+
+            box-shadow:
+                0 20px 60px
+                rgba(0,0,0,0.25);
+
+            position: relative;
+
+            z-index: 5;
+        }
+
+
+        /* =========================================
+           PROPOSAL SCREEN
+        ========================================= */
+
+        .main-heart {
+
+            font-size: 80px;
+
+            margin-bottom: 20px;
+
+            animation:
+                heartbeat 1.2s infinite;
+        }
+
+
+        @keyframes heartbeat {
+
+            0%,
+            100% {
+                transform: scale(1);
+            }
+
+            50% {
+                transform: scale(1.15);
+            }
+        }
+
+
+        h1 {
+
+            font-size:
+                clamp(42px, 8vw, 72px);
+
+            margin-bottom: 15px;
+        }
+
+
+        h2 {
+
+            font-size:
+                clamp(27px, 5vw, 42px);
+
+            margin-bottom: 20px;
+        }
+
+
+        .intro-text {
+
+            font-size: 20px;
+
+            line-height: 1.8;
+
+            margin-bottom: 30px;
+        }
+
+
+        /* =========================================
+           BUTTONS
+        ========================================= */
+
+        .buttons {
+
+            min-height: 150px;
+
+            display: flex;
+
+            justify-content: center;
+
+            align-items: center;
+
+            gap: 30px;
+
+            flex-wrap: wrap;
+        }
+
+
+        button {
+
+            border: none;
+
+            border-radius: 50px;
+
+            padding: 16px 35px;
+
+            font-size: 20px;
+
+            font-weight: bold;
+
+            cursor: pointer;
+
+            transition:
+                transform 0.4s ease,
+                opacity 0.4s ease;
+
+            box-shadow:
+                0 8px 25px
+                rgba(0,0,0,0.2);
+        }
+
+
+        #yesBtn {
+
+            background: #2ecc71;
+
+            color: white;
+        }
+
+
+        #noBtn {
+
+            background: white;
+
+            color: #ff4f70;
+        }
+
+
+        #message {
+
+            min-height: 35px;
+
+            margin-top: 20px;
+
+            font-size: 18px;
+
+            font-weight: bold;
+        }
+
+
+        .hidden {
+            display: none;
+        }
+
+
+        /* =========================================
+           STORY
+        ========================================= */
+
+        #storyScreen {
+
+            animation:
+                fadeIn 1.2s ease;
+        }
+
+
+        @keyframes fadeIn {
+
+            from {
+
+                opacity: 0;
+
+                transform:
+                    translateY(50px);
+            }
+
+            to {
+
+                opacity: 1;
+
+                transform:
+                    translateY(0);
+            }
+        }
+
+
+        .story-heading {
+
+            font-size:
+                clamp(38px, 7vw, 60px);
+
+            margin-bottom: 10px;
+        }
+
+
+        .story-subheading {
+
+            font-size: 20px;
+
+            opacity: 0.9;
+
+            margin-bottom: 55px;
+        }
+
+
+        
+
+
+        /* =========================================
+           STORY TIMELINE
+        ========================================= */
+
+        .timeline {
+
+            position: relative;
+
+            max-width: 700px;
+
+            margin: auto;
+        }
+
+
+        .timeline::before {
+
+            content: "";
+
+            position: absolute;
+
+            left: 50%;
+
+            top: 0;
+
+            bottom: 0;
+
+            width: 3px;
+
+            background:
+                rgba(255,255,255,0.5);
+
+            transform:
+                translateX(-50%);
+        }
+
+
+        .story-card {
+
+            width: 45%;
+
+            padding: 25px;
+
+            margin-bottom: 50px;
+
+            background:
+                rgba(255,255,255,0.17);
+
+            border-radius: 22px;
+
+            box-shadow:
+                0 10px 30px
+                rgba(0,0,0,0.15);
+
+            position: relative;
+
+            animation:
+                cardIn 1s ease;
+        }
+
+
+        @keyframes cardIn {
+
+            from {
+
+                opacity: 0;
+
+                transform:
+                    translateY(30px);
+            }
+
+            to {
+
+                opacity: 1;
+
+                transform:
+                    translateY(0);
+            }
+        }
+
+
+        .story-card.left {
+
+            margin-right: auto;
+        }
+
+
+        .story-card.right {
+
+            margin-left: auto;
+        }
+
+
+        .story-card h3 {
+
+            font-size: 26px;
+
+            margin-bottom: 15px;
+        }
+
+
+        .story-card p {
+
+            font-size: 17px;
+
+            line-height: 1.7;
+
+            margin: 0;
+        }
+
+
+        /* =========================================
+           DATE
+        ========================================= */
+
+        .special-date {
+
+            font-size: 40px;
+
+            font-weight: bold;
+
+            line-height: 1.4;
+
+            margin: 20px 0;
+
+            animation:
+                heartbeat 1.5s infinite;
+        }
+
+
+        /* =========================================
+           MEMORIES
+        ========================================= */
+
+        .memories {
+
+            margin-top: 80px;
+
+            padding-top: 55px;
+
+            border-top:
+                1px solid
+                rgba(255,255,255,0.4);
+        }
+
+
+        .memories h2 {
+
+            font-size:
+                clamp(38px, 7vw, 58px);
+
+            margin-bottom: 10px;
+        }
+
+
+        .memories-subtitle {
+
+            font-size: 19px;
+
+            margin-bottom: 60px;
+
+            opacity: 0.9;
+        }
+
+
+        /* =========================================
+           PHOTO TIMELINE
+        ========================================= */
+
+        .photo-timeline {
+
+            position: relative;
+
+            max-width: 700px;
+
+            margin: auto;
+        }
+
+
+        .photo-timeline::before {
+
+            content: "";
+
+            position: absolute;
+
+            left: 50%;
+
+            top: 0;
+
+            bottom: 0;
+
+            width: 3px;
+
+            background:
+                rgba(255,255,255,0.45);
+
+            transform:
+                translateX(-50%);
+        }
+
+
+        .photo-row {
+
+            width: 100%;
+
+            display: flex;
+
+            align-items: center;
+
+            position: relative;
+
+            margin-bottom: 65px;
+
+            min-height: 230px;
+        }
+
+
+        .photo-row.left {
+
+            justify-content: flex-start;
+        }
+
+
+        .photo-row.right {
+
+            justify-content: flex-end;
+        }
+
+
+        /* =========================================
+           PASSPORT STYLE PHOTO
+        ========================================= */
+
+        .photo-card {
+
+            width: 180px;
+
+            height: 220px;
+
+            padding: 8px 8px 28px 8px;
+
+            background: white;
+
+            border-radius: 5px;
+
+            box-shadow:
+                0 15px 35px
+                rgba(0,0,0,0.3);
+
+            position: relative;
+
+            z-index: 3;
+
+            transition:
+                transform 0.4s ease,
+                box-shadow 0.4s ease;
+        }
+
+
+        .photo-card:hover {
+
+            transform:
+                scale(1.08)
+                rotate(0deg);
+
+            box-shadow:
+                0 20px 45px
+                rgba(0,0,0,0.4);
+        }
+
+
+        .photo-card img {
+
+            width: 100%;
+
+            height: 180px;
+
+            object-fit: cover;
+
+            display: block;
+
+            border-radius: 3px;
+        }
+
+
+        /* =========================================
+           PHOTO ROTATION
+        ========================================= */
+
+        .photo-row:nth-child(odd)
+        .photo-card {
+
+            transform:
+                rotate(-4deg);
+        }
+
+
+        .photo-row:nth-child(even)
+        .photo-card {
+
+            transform:
+                rotate(4deg);
+        }
+
+
+        .photo-number {
+
+            position: absolute;
+
+            left: 0;
+
+            right: 0;
+
+            bottom: 5px;
+
+            color: #555;
+
+            font-size: 12px;
+
+            font-weight: bold;
+
+            text-align: center;
+        }
+
+
+        /* =========================================
+           TIMELINE HEART
+        ========================================= */
+
+        .photo-row::after {
+
+            content: "❤️";
+
+            position: absolute;
+
+            left: 50%;
+
+            top: 50%;
+
+            transform:
+                translate(-50%, -50%);
+
+            width: 35px;
+
+            height: 35px;
+
+            display: flex;
+
+            justify-content: center;
+
+            align-items: center;
+
+            background: #ff7eb3;
+
+            border-radius: 50%;
+
+            font-size: 17px;
+
+            z-index: 4;
+        }
+
+
+        /* =========================================
+           FINAL MESSAGE
+        ========================================= */
+
+        .final-message {
+
+            margin-top: 80px;
+
+            padding-top: 50px;
+
+            border-top:
+                1px solid
+                rgba(255,255,255,0.4);
+        }
+
+
+        .final-message h2 {
+
+            font-size: 38px;
+        }
+
+
+        .final-message p {
+
+            font-size: 21px;
+
+            line-height: 1.8;
+        }
+
+
+        .forever {
+
+            font-size: 38px;
+
+            font-weight: bold;
+
+            margin-top: 25px;
+
+            animation:
+                heartbeat 1.5s infinite;
+        }
+
+
+        /* =========================================
+           MOBILE
+        ========================================= */
+
+        @media(max-width:600px) {
+
+            .container {
+
+                width: 94%;
+
+                padding:
+                    40px 18px;
+
+                margin:
+                    25px auto;
+            }
+
+
+            .timeline::before {
+
+                left: 15px;
+            }
+
+
+            .story-card {
+
+                width:
+                    calc(100% - 40px);
+
+                margin-left:
+                    40px !important;
+
+                margin-right:
+                    0 !important;
+            }
+
+
+            .photo-card {
+
+                width: 145px;
+
+                height: 185px;
+            }
+
+
+            .photo-card img {
+
+                height: 150px;
+            }
+
+
+            .photo-timeline::before {
+
+                left: 50%;
+            }
+
+
+            .photo-row {
+
+                min-height: 200px;
+
+                margin-bottom: 45px;
+            }
+
+
+            .special-date {
+
+                font-size: 32px;
+            }
+
+
+            .forever {
+
+                font-size: 30px;
+            }
+        }
+
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <!-- =========================================
+         FLOATING HEARTS
+    ========================================= -->
+
+    <div class="floating-heart"
+         style="left:5%;animation-delay:0s;">
+        ❤️
+    </div>
+
+    <div class="floating-heart"
+         style="left:15%;animation-delay:2s;">
+        💕
+    </div>
+
+    <div class="floating-heart"
+         style="left:30%;animation-delay:4s;">
+        💗
+    </div>
+
+    <div class="floating-heart"
+         style="left:45%;animation-delay:1s;">
+        ❤️
+    </div>
+
+    <div class="floating-heart"
+         style="left:60%;animation-delay:3s;">
+        💖
+    </div>
+
+    <div class="floating-heart"
+         style="left:75%;animation-delay:5s;">
+        💕
+    </div>
+
+    <div class="floating-heart"
+         style="left:90%;animation-delay:2s;">
+        ❤️
+    </div>
+    <audio id="loveSong" loop>
+        <source src="music/our-song.mp3" type="audio/mpeg">
+    </audio>
+
+
+
+    <!-- =========================================
+         PROPOSAL
+    ========================================= -->
+
+    <div
+        class="container"
+        id="proposalScreen">
+
+
+        <div class="main-heart">
+            ❤️
+        </div>
+
+
+        <h1>
+            Hi, Brindha ❤️
+        </h1>
+
+
+        <h2>
+            Will you marry me? 💍
+        </h2>
+
+
+        <p class="intro-text">
+
+            I don't need a perfect life...
+
+            <br>
+
+            I just want a life with you. ❤️
+
+        </p>
+
+
+        <div class="buttons">
+
+
+            <button
+                id="yesBtn"
+                onclick="sayYes()">
+
+                YES ❤️
+
+            </button>
+
+
+            <button
+                id="noBtn"
+                onclick="sayNo()">
+
+                NO 😢
+
+            </button>
+
+
+        </div>
+
+
+        <div id="message"></div>
+
+
+    </div>
+
+
+
+    <!-- =========================================
+         STORY
+    ========================================= -->
+
+    <div
+        class="container hidden"
+        id="storyScreen">
+
+
+        <div class="main-heart">
+            💖
+        </div>
+
+
+        <div class="story-heading">
+
+            Where It All Started...
+
+        </div>
+
+
+        <div class="story-subheading">
+
+            A little story about us ❤️
+
+        </div>
+
+
+
+        <!-- STORY TIMELINE -->
+
+        <div class="timeline">
+
+
+            <div class="story-card left">
+
+                <h3>
+                    Six Months 👀
+                </h3>
+
+                <p>
+
+                    I saw you for six months...
+
+                    <br><br>
+
+                    Six months of seeing you,
+                    knowing you were there,
+                    but never knowing what
+                    was going to happen between us.
+
+                </p>
+
+            </div>
+
+
+
+            <div class="story-card right">
+
+                <h3>
+                    That One Moment 🥹
+                </h3>
+
+                <p>
+
+                    And then one day...
+
+                    <br><br>
+
+                    You came up to me
+                    and talked with me.
+
+                    <br><br>
+
+                    Maybe it was just
+                    a simple conversation
+                    for you...
+
+                    <br><br>
+
+                    But for me,
+                    that moment made me smile. ❤️
+
+                </p>
+
+            </div>
+
+
+
+            <div class="story-card left">
+
+                <h3>
+                    One Week Later 💕
+                </h3>
+
+                <p>
+
+                    And then, after just one week...
+
+                    <br><br>
+
+                    You proposed to me.
+
+                    <br><br>
+
+                    I never expected that one moment
+                    to become the beginning
+                    of something so beautiful.
+
+                </p>
+
+            </div>
+
+
+
+            <div class="story-card right">
+
+                <h3>
+                    The Moment ❤️
+                </h3>
+
+
+                <div class="special-date">
+
+                    23rd<br>
+                    12:30 AM<br>
+                    2026
+
+                </div>
+
+
+                <p>
+
+                    I'll never forget this moment.
+
+                    <br><br>
+
+                    Because this wasn't
+                    just a date and time.
+
+                    <br><br>
+
+                    This was the moment
+                    our story truly began.
+
+                </p>
+
+            </div>
+
+
+
+            <div class="story-card left">
+
+                <h3>
+                    Until Today 🫶
+                </h3>
+
+                <p>
+
+                    And look at us now...
+
+                    <br><br>
+
+                    We've been through so much together.
+
+                    <br><br>
+
+                    ❤️ Love
+
+                    <br>
+
+                    😂 Happiness
+
+                    <br>
+
+                    😭 Sadness
+
+                    <br>
+
+                    😤 Fights
+
+                    <br>
+
+                    🥹 Tears
+
+                    <br>
+
+                    🤣 Crazy moments
+
+                    <br><br>
+
+                    We've shared everything.
+
+                    <br><br>
+
+                    And through all the good and bad...
+
+                    <br><br>
+
+                    We're still here. ❤️
+
+                </p>
+
+            </div>
+
+
+        </div>
+
+
+
+        <!-- =====================================
+             MEMORIES
+        ===================================== -->
+
+        <div class="memories">
+
+
+            <div class="main-heart">
+                📸
+            </div>
+
+
+            <h2>
+                Our Memories ❤️
+            </h2>
+
+
+            <p class="memories-subtitle">
+
+                A few moments I want to keep forever...
+
+            </p>
+
+
+
+            <div class="photo-timeline">
+
+
+                <!-- PHOTO 1 -->
+
+                <div class="photo-row left">
+
+                    <div class="photo-card">
+
+                        <img
+                            src="images/photo1.jpg"
+                            alt="Our Memory 1">
+
+                        <div class="photo-number">
+                            Memory #01 ❤️
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- PHOTO 2 -->
+
+                <div class="photo-row right">
+
+                    <div class="photo-card">
+
+                        <img
+                            src="images/photo2.jpg"
+                            alt="Our Memory 2">
+
+                        <div class="photo-number">
+                            Memory #02 ❤️
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- PHOTO 3 -->
+
+                <div class="photo-row left">
+
+                    <div class="photo-card">
+
+                        <img
+                            src="images/photo3.jpg"
+                            alt="Our Memory 3">
+
+                        <div class="photo-number">
+                            Memory #03 ❤️
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- PHOTO 4 -->
+
+                <div class="photo-row right">
+
+                    <div class="photo-card">
+
+                        <img
+                            src="images/photo4.jpg"
+                            alt="Our Memory 4">
+
+                        <div class="photo-number">
+                            Memory #04 ❤️
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- PHOTO 5 -->
+
+                <div class="photo-row left">
+
+                    <div class="photo-card">
+
+                        <img
+                            src="images/photo5.jpg"
+                            alt="Our Memory 5">
+
+                        <div class="photo-number">
+                            Memory #05 ❤️
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- PHOTO 6 -->
+
+                <div class="photo-row right">
+
+                    <div class="photo-card">
+
+                        <img
+                            src="images/photo6.jpg"
+                            alt="Our Memory 6">
+
+                        <div class="photo-number">
+                            Memory #06 ❤️
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- PHOTO 7 -->
+
+                <div class="photo-row left">
+
+                    <div class="photo-card">
+
+                        <img
+                            src="images/photo7.jpg"
+                            alt="Our Memory 7">
+
+                        <div class="photo-number">
+                            Memory #07 ❤️
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- PHOTO 8 -->
+
+                <div class="photo-row right">
+
+                    <div class="photo-card">
+
+                        <img
+                            src="images/photo8.jpg"
+                            alt="Our Memory 8">
+
+                        <div class="photo-number">
+                            Memory #08 ❤️
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <!--
+                =====================================
+                ADD MORE PHOTOS HERE
+
+                Copy this block for photo9,
+                photo10, photo11... up to photo20.
+
+                =====================================
+                -->
+
+
+                <!-- PHOTO 9 -->
+
+                <div class="photo-row left">
+
+                    <div class="photo-card">
+
+                        <img
+                            src="images/photo9.jpg"
+                            alt="Our Memory 9">
+
+                        <div class="photo-number">
+                            Memory #09 ❤️
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- PHOTO 10 -->
+
+                <div class="photo-row right">
+
+                    <div class="photo-card">
+
+                        <img
+                            src="images/photo10.jpg"
+                            alt="Our Memory 10">
+
+                        <div class="photo-number">
+                            Memory #10 ❤️
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+
+
+            <!-- =====================================
+                 FINAL MESSAGE
+            ===================================== -->
+
+            <div class="final-message">
+
+
+                <h2>
+                    After Everything... ❤️
+                </h2>
+
+
+                <p>
+
+                    We've laughed.
+
+                    <br>
+
+                    We've cried.
+
+                    <br>
+
+                    We've fought.
+
+                    <br>
+
+                    We've forgiven.
+
+                    <br>
+
+                    We've grown.
+
+                    <br><br>
+
+                    We've shared love,
+                    sadness, happiness,
+                    fights and countless memories.
+
+                    <br><br>
+
+                    And through every single moment...
+
+                    <br><br>
+
+                    I still choose you.
+
+                    <br>
+
+                    And I will keep choosing you.
+
+                    <br>
+
+                    Every single day.
+
+                </p>
+
+
+                <div class="forever">
+
+                    You + Me = Forever ❤️
+
+                </div>
+
+
+                <p style="margin-top:40px;">
+
+                    Brindha...
+
+                    <br><br>
+
+                    Thank you for being
+                    such a beautiful part
+                    of my life.
+
+                    <br><br>
+
+                    I love you. ❤️
+
+                </p>
+
+
+            </div>
+
+
+        </div>
+
+
+    </div>
+
+
+
+    <script>
+
+
+        /* =========================================
+           NO BUTTON
+        ========================================= */
+
+        let noCount = 0;
+
+
+        const noBtn =
+            document.getElementById("noBtn");
+
+
+        const yesBtn =
+            document.getElementById("yesBtn");
+
+
+        const message =
+            document.getElementById("message");
+
+
+        function sayNo() {
+
+            noCount++;
+
+
+            if (noCount === 1) {
+
+                noBtn.style.transform =
+                    "scale(1.3)";
+
+                message.innerHTML =
+                    "Are you sure, Brindha? 🥺❤️";
+            }
+
+
+            else if (noCount === 2) {
+
+                noBtn.style.transform =
+                    "scale(1.7)";
+
+                message.innerHTML =
+                    "Think again... 🥹💕";
+            }
+
+
+            else if (noCount === 3) {
+
+                noBtn.style.transform =
+                    "scale(2.2)";
+
+                message.innerHTML =
+                    "Please don't break my heart 😭❤️";
+            }
+
+
+            else if (noCount >= 4) {
+
+                noBtn.style.transform =
+                    "scale(2.8)";
+
+                noBtn.disabled = true;
+
+                noBtn.style.cursor =
+                    "not-allowed";
+
+                noBtn.style.opacity =
+                    "0.5";
+
+                noBtn.innerHTML =
+                    "NO 😭";
+
+
+                message.innerHTML =
+                    "Okay... NO is not available anymore 😂❤️<br><br>Click YES! 💍";
+
+
+                yesBtn.style.transform =
+                    "scale(1.5)";
+            }
+
+        }
+
+
+
+        /* =========================================
+           YES BUTTON
+        ========================================= */
+
+function sayYes() {
+
+    // Hide proposal
+    document
+        .getElementById("proposalScreen")
+        .classList.add("hidden");
+
+    // Show love story
+    document
+        .getElementById("storyScreen")
+        .classList.remove("hidden");
+
+    // Start the song
+    const song =
+        document.getElementById("loveSong");
+
+    song.currentTime = 0;
+
+    song.play().catch(function(error) {
+        console.log("Song could not autoplay:", error);
+    });
+
+    // Create hearts
+    createHearts();
+
+    // Go to the beginning of the story
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+}
+
+
+
+        /* =========================================
+           CREATE HEARTS
+        ========================================= */
+
+        function createHearts() {
+
+            for (
+                let i = 0;
+                i < 50;
+                i++
+            ) {
+
+                const heart =
+                    document.createElement("div");
+
+
+                heart.className =
+                    "floating-heart";
+
+
+                const heartTypes = [
+                    "❤️",
+                    "💖",
+                    "💕",
+                    "💗",
+                    "💓",
+                    "💘"
+                ];
+
+
+                heart.innerHTML =
+                    heartTypes[
+                        Math.floor(
+                            Math.random() *
+                            heartTypes.length
+                        )
+                    ];
+
+
+                heart.style.left =
+                    Math.random() * 100 + "%";
+
+
+                heart.style.animationDuration =
+                    (Math.random() * 5 + 4) + "s";
+
+
+                heart.style.animationDelay =
+                    Math.random() * 4 + "s";
+
+
+                document.body.appendChild(heart);
+
+            }
+
+        }
+
+
+    </script>
+
+
+</body>
+
+</html>
+```
